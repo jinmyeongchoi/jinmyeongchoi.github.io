@@ -43,8 +43,11 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-interweaving-marginals-into-multivariate-sample-paths-training-free-dependence-construction-for-probabilistic-time-series-foundation-models-was-accepted-to-the-fmts-workshop-at-neurips-2026",
           title: 'Our paper, “Interweaving Marginals into Multivariate Sample Paths: Training-Free Dependence Construction for Probabilistic...',
           description: "",
-          section: "News",},{id: "news-coming-soon-our-new-preprint-when-time-series-foundation-models-fail-under-cross-channel-dependence",
-          title: 'Coming soon: our new preprint, “When Time Series Foundation Models Fail Under Cross-Channel...',
+          section: "News",},{id: "news-our-preprint-when-time-series-foundation-models-fail-under-cross-channel-dependence-is-now-available-on-arxiv",
+          title: 'Our preprint, “When Time Series Foundation Models Fail Under Cross-Channel Dependence,” is now...',
+          description: "",
+          section: "News",},{id: "news-i-ll-be-attending-neurips-2026-in-sydney-our-paper-interweaving-marginals-into-multivariate-sample-paths-training-free-dependence-construction-for-probabilistic-time-series-foundation-models-was-selected-for-an-oral-presentation-at-the-fmts-workshop-see-you-in-sydney",
+          title: 'I’ll be attending NeurIPS 2026 in Sydney! Our paper, “Interweaving Marginals into Multivariate...',
           description: "",
           section: "News",},{
         id: 'social-cv',
