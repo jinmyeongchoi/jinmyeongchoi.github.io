@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper, "[When Time Series Foundation Models Fail Under Cross-Channel Dependence](https://arxiv.org/abs/2611.39397v1)," was accepted to ICLR 2027.
+Excited to share that our paper, "[When Time Series Foundation Models Fail Under Cross-Channel Dependence](https://arxiv.org/abs/2611.39397v1)," has been accepted to ICLR 2027! See you in San Francisco! 🇺🇸
