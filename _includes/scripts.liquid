@@ -299,6 +299,17 @@
   ></script>
 {% endif %}
 
+{% if site.goatcounter_analytics and site.goatcounter_analytics != empty %}
+  <script
+    {% if site.enable_cookie_consent %}
+      type="text/plain" data-category="analytics"
+    {% endif %}
+    async
+    data-goatcounter="{{ site.goatcounter_analytics | escape }}"
+    src="https://gc.zgo.at/count.js"
+  ></script>
+{% endif %}
+
 {% if site.enable_progressbar %}
   <!-- Scrolling Progress Bar -->
   <script defer src="{{ '/assets/js/progress-bar.js' | relative_url | bust_file_cache }}" type="text/javascript"></script>
